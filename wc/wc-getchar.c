@@ -2,7 +2,7 @@
 
 int main()
 {   
-    int i;
-    for (i = 0; getchar(), !feof(stdin); i++);
-    printf(" %d random.data\n", i);
+    size_t newlines = 0;
+    while (!feof(stdin)) newlines += getchar() == '\n';
+    printf(" %zu random.data\n", newlines);
 }
