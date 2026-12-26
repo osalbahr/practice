@@ -1,6 +1,6 @@
 CFLAGS = -O3
 
-all: wc-getchar
+all: wc-getchar wc-getchar-branched
 wc-getchar: wc-getchar.c
 wc-getchar-branched: wc-getchar-branched.c
 
